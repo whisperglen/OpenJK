@@ -15,6 +15,15 @@ Our aims are to:
 [![build](https://github.com/JACoders/OpenJK/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/JACoders/OpenJK/actions/workflows/build.yml?query=branch%3Amaster)
 [![coverity](https://scan.coverity.com/projects/1153/badge.svg)](https://scan.coverity.com/projects/1153)
 
+## RTX Remix
+Get the files from [remixcfg](./remixcfg/), and OGL wrapper from here: [QindieGL](https://github.com/whisperglen/QindieGL/releases).
+
+- the assets6.pk3 adds projectile lights to weapons in JediKnight.
+- the autoexec.cfg sets remix friendly cvars.
+
+- you need to mark as decals all animated textures
+- some maps that have a separate skybox in JA you need to enable sky detection in Remix. The OGL wrapper creates a config file, which lets you change remix settings per map to help with this and with fog.
+
 ## Supported Games
 
 | Game | Single Player | Multi Player |
